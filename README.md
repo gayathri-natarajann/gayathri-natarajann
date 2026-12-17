@@ -8,29 +8,13 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:100505,30:1A0808,65:450D0D,100:8B0000&height=200&section=header&text=GAYATHRI%20NATARAJAN&fontSize=48&fontColor=FFFFFF&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,30:1C1C1C,65:5C0000,100:B5121B&height=210&section=header&text=GAYATHRI%20NATARAJAN&fontSize=42&fontColor=F5F5F5&fontAlignY=38&desc=Python%20Full%20Stack%20Developer&descAlignY=60&descSize=18" />
 
-# Hey there, I'm Gayathri Natarajan 
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=D65A6A&center=true&vCenter=true&width=650&lines=Aspiring+Python+Full+Stack+Developer;Python+%7C+Django+%7C+Flask;B.Sc+Computer+Science;Building+Creative+Web+Applications;Always+Learning+Something+New!" alt="Typing SVG"/>
-
+<h1 align="center">
+  𝐇𝐄𝐘 𝐓𝐇𝐄𝐑𝐄, 𝐈'𝐌 𝐆𝐀𝐘𝐀𝐓𝐇𝐑𝐈 𝐍𝐀𝐓𝐀𝐑𝐀𝐉𝐀𝐍
+</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=C0C0C0&center=true&vCenter=true&width=650&lines=ASPIRING+PYTHON+FULL+STACK+DEVELOPER;B.Sc.+COMPUTER+SCIENCE+GRADUATE;PYTHON+%7C+DJANGO+%7C+FLASK;BUILDING+CREATIVE+WEB+APPLICATION" />
 <br/>
-
-<a href="https://github.com/gayathri-natarajann">
-<img src="https://komarev.com/ghpvc/?username=gayathri-natarajann&label=PROFILE+VIEWS&color=8B0000&style=for-the-badge" alt="Profile Views"/>
-</a>
-
-<a href="https://github.com/gayathri-natarajann?tab=followers">
-<img src="https://img.shields.io/github/followers/gayathri-natarajann?label=FOLLOWERS&style=for-the-badge&color=B22222&labelColor=100505" alt="Followers"/>
-</a>
-
-<a href="https://github.com/gayathri-natarajann?tab=repositories">
-<img src="https://img.shields.io/github/stars/gayathri-natarajann?label=STARS&style=for-the-badge&color=D65A6A&labelColor=100505" alt="Stars"/>
-</a>
-
-<br/><br/>
-
-**Turning ideas into reality, one line of code at a time.** 
 
 </div>
 
@@ -44,11 +28,11 @@
 <tr>
 <td width="65%" valign="middle">
 
-### Hello, World! I'm Gayathri N 
+### Hello, I'm GAYATHRI N 
 
 I'm an aspiring **Python Full Stack Developer** passionate about creating modern, responsive and user-friendly web applications.
 
--  B.Sc. Computer Science
+-  B.Sc. Computer Science (2026)
 -  Learning Python Full Stack Development
 -  Exploring Django, Flask, JavaScript and REST APIs
 -  Building Full Stack Web Development Projects
@@ -125,23 +109,22 @@ I enjoy learning new technologies, developing practical projects and transformin
 
 <br/><br/>
 
-### CONTRIBUTION ACTIVITY
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=gayathri-natarajann&bg_color=100505&color=FFFFFF&line=B22222&point=D65A6A&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+<!-- <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=gayathri-natarajann&bg_color=100505&color=FFFFFF&line=B22222&point=D65A6A&area=true&hide_border=true" alt="Contribution Activity Graph"/>
 
-</div>
+</div> -->
 
 ---
 
 <!-- ===================== CONTRIBUTION SNAKE ===================== -->
 
-<h2 align="center">CONTRIBUTION SNAKE</h2>
+<!-- <h2 align="center">CONTRIBUTION SNAKE</h2>
 
 <div align="center">
 
 <img width="100%" src="https://raw.githubusercontent.com/gayathri-natarajann/gayathri-natarajann/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 
-</div>
+</div> -->
 
 <!--
 =========================================================
@@ -196,7 +179,7 @@ After adding the workflow:
 =========================================================
 -->
 
----
+
 
 <!-- ===================== FEATURED PROJECTS ===================== -->
 
@@ -223,34 +206,24 @@ After adding the workflow:
 <h2 align="center">CONNECT WITH ME</h2>
 
 <div align="center">
-
+<br/>
 <a href="mailto:gayathrinatarajan212005@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-8B0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
+<a href="https://www.linkedin.com/in/[gayathri-natarajannnn]/">
 <img src="https://img.shields.io/badge/LINKEDIN-B22222?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://x.com/[YOUR_X_USERNAME]">
-<img src="https://img.shields.io/badge/X-450D0D?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
 
-<a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
+<a href="https://www.instagram.com/[gayuuu_offxl]/">
 <img src="https://img.shields.io/badge/INSTAGRAM-A52A2A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
-<a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
-<img src="https://img.shields.io/badge/TIKTOK-1A0808?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-</a>
 
-<a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
-<img src="https://img.shields.io/badge/YOUTUBE-8B0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
 
-<br/><br/>
+<br/>
 
-**LET'S CONNECT, LEARN AND GROW TOGETHER! **
 
 </div>
 
@@ -260,7 +233,7 @@ After adding the workflow:
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,30:450D0D,65:1A0808,100:100505&height=150&section=footer&animation=twinkling" alt="Red Waving Footer"/>
+
 
 ### THANKS FOR VISITING MY PROFILE! 
 
